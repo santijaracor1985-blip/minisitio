@@ -1,0 +1,9 @@
+#contacto {
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+#contacto input, #contacto button {
+  display: block;
+  margin-bottom: 10px;
+}
